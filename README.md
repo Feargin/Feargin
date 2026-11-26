@@ -16,9 +16,10 @@
 </p>
 
 <p align="center">
-  <a href="assets/yan-panaev-showreel-en.mp4">
-    <img src="assets/showreel-poster.jpg" alt="Watch the 2:39 showreel" width="88%">
-  </a>
+  <a href="https://github.com/Feargin/Feargin/raw/main/assets/yan-panaev-showreel-en.mp4">
+    <img src="assets/showreel-teaser.gif" alt="Showreel preview: interactive parks, a real-time AI painter in Unity, products" width="88%">
+  </a><br>
+  <a href="https://github.com/Feargin/Feargin/raw/main/assets/yan-panaev-showreel-en.mp4"><b>▶ Watch the full showreel</b></a> · 2:39 · MP4
 </p>
 
 ## What I do
