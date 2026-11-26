@@ -1,65 +1,81 @@
 <p align="center">
-  <img src="assets/feargin-header.png" alt="Abstract systems map for AI tools, Unity infrastructure, phygital operations, and agentic workspaces" width="100%">
+  <img src="assets/feargin-header.png" alt="Systems map: AI tools, Unity infrastructure and interactive installations" width="100%">
 </p>
 
-<h1 align="center">Yan Panaev / Feargin</h1>
+<h1 align="center">Yan Panaev</h1>
 
 <p align="center">
-  <strong>AI Tools & Platform Engineer</strong><br>
-  Unity Infrastructure · Agentic Workspaces · Phygital Operations · Simulation Systems
+  <b>Head of AI Adoption &amp; Automation · Lead Platform Engineer</b><br>
+  I turn AI from demos into systems that a small team can run every day.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ProAnima">ProAnima</a> ·
   <a href="https://proanima.net">proanima.net</a> ·
-  <a href="https://nexus.proanima.net">Kodeks Nexus</a>
+  <a href="https://t.me/Feargin7">Telegram</a> ·
+  <a href="https://github.com/ProAnima">ProAnima on GitHub</a>
 </p>
 
----
+<p align="center">
+  <a href="assets/yan-panaev-showreel-en.mp4">
+    <img src="assets/showreel-poster.jpg" alt="Watch the 2:39 showreel" width="88%">
+  </a>
+</p>
 
-I build tools for complex systems: AI-assisted engineering workflows, Unity infrastructure, private knowledge workspaces, computer vision SDKs, and operational platforms for interactive installations.
+## What I do
 
-My background crosses biology, industrial automation, Unity development, platform engineering, teaching, field expeditions, and long-form worldbuilding. The common thread is systems: understanding how messy moving parts behave, then building tools that make them observable, controllable, and easier to evolve.
+I lead platform engineering and AI adoption for interactive parks at **Hello.IO** and build my own products at **ProAnima Studio**. Before that, I founded an industrial automation company and sold it.
 
-## Current Focus
+## Results at Hello.IO, 2021 to now
 
-| Area | What I Build |
+Hello.IO builds interactive parks and installations: about 30 parks, 400+ game stations, projects in 35+ countries. I joined as a junior Unity developer and now own roughly 90% of the company infrastructure.
+
+- **Station deployment** went from several hours to about 10 minutes, through a station management platform I built: install, updates, licensing, diagnostics, remote control.
+- **Unity releases** went from about 48 hours to 4, with a shared Jenkins library for builds, tests and publishing.
+- **Stability:** zero CI outages caused by Jenkins in six months.
+- **AI adoption:** after 20+ trainings the whole team works with AI tools. Agents write the code, I own architecture and review, which lets me run 10+ products in parallel.
+- **Insourcing:** tracking, avatar servers and admin panels moved from outside contractors to in-house.
+- **R&D:** the first StreamDiffusion painter running natively in Unity, 30+ FPS with 4K upscaling through my own NVIDIA upscaler adapter for .NET and Unity. Shown at an international AI expo in Astana.
+
+## What I can build for your company
+
+**Turnkey AI integration.** Process audit, a map of manual work, a pilot with a clear metric, integration into the tools your team already uses, training, and support until it sticks. Typical targets: support and incident triage, internal knowledge bases with RAG, AI in CI/CD and reporting.
+
+**New applications.** From idea to release and updates: architecture, development with AI agents, CI/CD, installers, auto-updates and install analytics. Windows, macOS, Linux, Android, iOS, web and Unity.
+
+**Secure corporate systems.** Your data stays inside the company: self-hosted builds and packages, a private network without open ports, your own gateway to AI models with access control and audit, agents that write only after a person approves, backups and disaster recovery.
+
+## Products at ProAnima Studio
+
+| Product | What it does |
 | --- | --- |
-| **AI engineering** | LLM-assisted development, code review loops, RAG, MCP tools, agent workflows, context discipline, verification. |
-| **Unity infrastructure** | Editor tooling, build automation, CI/CD, asset bundles, localization, test pipelines, internal devtools. |
-| **Phygital operations** | Launchers, installers, self-update flows, RMM, MQTT control planes, remote control, telemetry, diagnostics. |
-| **Computer vision** | Unity-first detection and tracking pipelines, ONNX / Unity Inference, model profiles, frame sources, visualization. |
-| **Simulation systems** | Artificial life, genome-driven behavior, chemical environments, emergent species, worldbuilding as systems design. |
+| [Arkvory](https://github.com/ProAnima/Arkvory) | Self-hosted repository for builds, packages, Docker images and large files, with resumable transfers |
+| [Signal Lab](https://github.com/ProAnima/SignalLab) | Tests OSC, UDP/TCP, HTTP, WebSocket and MQTT: emulate devices and failures from the UI, CLI, CI or MCP |
+| [UVCS MCP](https://github.com/ProAnima/unity-version-control-mcp) | Safe MCP server for Unity Version Control and Plastic SCM, read-only by default |
+| [Unity Vision Tracker](https://github.com/ProAnima/unity-vision-tracker) | Computer vision for Unity: people and object detection, pose tracking |
+| [Sketchover](https://github.com/ProAnima/Sketchover) | Draw over your screen during calls and demos, on Windows, macOS and Linux |
+| [VDS Guardian](https://github.com/ProAnima/VDS-Guardian) | Backups and disaster recovery for VDS, Docker and databases |
+| [FocusNook](https://github.com/ProAnima/FocusNook) | A small always-on-top daily planner with local-first sync |
+| [Kodeks Nexus](https://nexus.proanima.net) | Local-first AI workspace for knowledge bases, with RAG and approval-gated agents |
+| [Kodeks AI Gateway](https://proanima.net/en/products/kodeks-ai-gateway/) | Gateway to AI providers: model routing, access control, usage metering and analytics |
+| ProAnima Hub, Relay, Bridge | Release channels with staged rollout, a private network control plane and its client |
+| BookCo, Merilo | Book clubs on Android and iOS; a tabletop RPG companion on Unity and .NET |
 
-## Featured Systems
+## Ahead of the curve
 
-| Project | What It Shows |
-| --- | --- |
-| [**Abyssal Bloom**](https://github.com/Feargin/Abyssal-Bloom) | Unity ECS artificial life simulation: genome mutation, metabolism, chemical environment, selection pressure, emergent species families. |
-| [**Unity Vision Tracker**](https://github.com/ProAnima/unity-vision-tracker) | Unity-first computer vision toolkit for detection, pose tracking, extensible camera sources, model profiles, and real-time visualization. |
-| [**Unity Version Control MCP**](https://github.com/ProAnima/unity-version-control-mcp) | Safe MCP server for Unity Version Control / Plastic SCM with readonly defaults and guarded write tools. |
-| **Kodeks Nexus** | Private AI workspace for living knowledge bases: RAG, agent tools, wiki workflows, chat sessions, file history, and desktop usage. |
+- **2021:** generative AI and computer vision in live installations, a year before ChatGPT
+- **2022:** Stable Diffusion in production right after its release
+- **2023:** my own AI coding assistant with file, search, edit and review tools; jailbreak and prompt-injection testing
+- **2024 to 2025:** role-based agents and agent swarms
+- **Now:** a bio-inspired neural network architecture for robots, with small specialized networks instead of one large model
 
-## Writing Direction
+## Background
 
-I write about practical engineering where AI, tools, and production systems meet:
+- Founded an industrial automation company, delivered 20+ sites with a team of up to 18, sold it in 2023
+- Three years in information security with zero data leaks
+- Long-form worldbuilding: a shared universe with 430+ encyclopedia articles, a constructed language and 4000+ hours of tabletop campaigns
 
-- AI engineering without vibe coding.
-- Unity as an infrastructure platform, not only a game engine.
-- Internal tools that turn release pain into repeatable operations.
-- MQTT and RMM as control layers for phygital installations.
-- Private AI workspaces instead of another chatbot.
-- Artificial life and worldbuilding as systems-thinking laboratories.
+**Stack:** C#, .NET, Unity, Python, TypeScript, Rust, Jenkins, Docker, MQTT, Grafana, InfluxDB, LLM APIs, MCP, RAG, ONNX, OpenCV
 
-## Principles
-
-- Tools before heroics.
-- Production workflows over demos.
-- Safety and auditability before automation hype.
-- Local-first and private-first where data matters.
-- Clear interfaces for complex systems.
-- Explain the system, not only the code.
-
-## Short Version
-
-I am most useful where a team has too much complexity, too many moving parts, and not enough visibility. I like turning that into tools, dashboards, agents, pipelines, and systems that people can actually operate.
+<p align="center">
+  <a href="https://proanima.net">proanima.net</a> · <a href="https://t.me/Feargin7">Telegram @Feargin7</a> · open to remote and hybrid roles
+</p>
