@@ -2,7 +2,7 @@
   <img src="assets/feargin-header.png" alt="Systems map: AI tools, Unity infrastructure and interactive installations" width="100%">
 </p>
 
-<h1 align="center">Yan Panaev</h1>
+<h1 align="center">Ian Panaev</h1>
 
 <p align="center">
   <b>Head of AI Adoption &amp; Automation · Lead Platform Engineer</b><br>
